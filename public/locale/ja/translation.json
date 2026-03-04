@@ -210,7 +210,7 @@
     },
     "section5": {
       "downloadApp": "アプリをダウンロード",
-      "saveThreeDollars": "新規ユーザーは$3を保存"
+      "saveThreeDollars": "新規ユーザーはアプリで₹250お得"
     },
     "copyRightsText": {
       "designedBy": "ウェブサイトのデザイン:",
@@ -312,7 +312,7 @@
       "car": {
         "iconAlt": "車",
         "title": "無料で迅速な配送",
-        "description": "$140以上のすべての注文に無料配送"
+        "description": "₹10,000以上のすべての注文に無料配送"
       },
       "headphone": {
         "iconAlt": "ヘッドフォン",

@@ -341,18 +341,19 @@
   bottom: 30px;
   left: -30px;
   background: white;
-  padding: 20px;
+  padding: 24px 28px;
   border-radius: 12px;
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 16px;
   z-index: 3;
+  min-width: 230px;
 
   @include m.large {
     left: 20px;
     bottom: 20px;
-    padding: 15px;
+    padding: 20px 24px;
   }
 
   @include m.medium {

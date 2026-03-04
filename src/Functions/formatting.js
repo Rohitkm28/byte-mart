@@ -7,15 +7,16 @@ export function getDiscountedPrice(originalPrice, discountPercentage) {
 }
 
 export function formatePrice(price) {
-  return new Intl.NumberFormat("en-US", {
+  return new Intl.NumberFormat("en-IN", {
     style: "currency",
-    currency: "USD",
+    currency: "INR",
     minimumFractionDigits: 2,
   }).format(price);
 }
 
 export function getNumericPrice(num) {
-  return +num.replace(/,|\$/g, "");
+  // Strip all non-digit and non-decimal characters (handles ₹, commas, etc.)
+  return +String(num).replace(/[^\d.]/g, "");
 }
 
 export const formatTwoDigits = (num) => String(num).padStart(2, "0");

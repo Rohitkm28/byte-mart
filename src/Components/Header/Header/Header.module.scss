@@ -1,9 +1,10 @@
 @use "src/Styles/mixins" as m;
 
 .header {
-  padding: 4px 14px 18px 14px;
-  margin-top: 30px;
-  border-bottom: 1px var(--medium-light-gray) solid;
+  padding: 10px 0;
+  margin-top: 0;
+  background-color: var(--primary);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.12);
 }
 
 @include m.medium {
@@ -23,7 +24,8 @@
   margin: 0 auto;
   display: grid;
   align-items: center;
-  grid-template-columns: 26% 1fr;
+  grid-template-columns: 200px minmax(0, 1fr) auto;
+  column-gap: 16px;
 }
 
 @include m.large {
@@ -43,14 +45,16 @@
 
 .container h1 {
   width: fit-content;
-  font-size: 1.5rem;
+  font-size: 1.6rem;
 }
 
 .container h1>a {
   -webkit-tap-highlight-color: transparent;
   outline: none;
-  color: var(--black);
+  color: var(--white);
   position: relative;
+  font-weight: 700;
+  letter-spacing: 0.02em;
 }
 
 .container>h1::first-letter {
@@ -58,7 +62,7 @@
 }
 
 .container>h1:has(:focus)::first-letter {
-  color: var(--orange-degree2);
+  color: var(--yellow);
 }
 
 .container h1>a::before {

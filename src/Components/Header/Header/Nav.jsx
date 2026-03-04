@@ -14,13 +14,17 @@ const Nav = () => {
         <li>
           <NavLink to="/">{t("nav.home")}</NavLink>
         </li>
-
+        
         <li>
-          <NavLink to="/contact">{t("nav.contact")}</NavLink>
+          <NavLink to="/about">{t("nav.about")}</NavLink>
         </li>
 
         <li>
-          <NavLink to="/about">{t("nav.about")}</NavLink>
+          <NavLink to="/products">Products</NavLink>
+        </li>
+
+        <li>
+          <NavLink to="/contact">{t("nav.contact")}</NavLink>
         </li>
 
         <li>

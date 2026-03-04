@@ -1,31 +1,41 @@
 :root {
-  --black: #000;
-  --very-dark-gray2: #181818;
-  --very-dark-gray: #252525;
+  --black: #000000;
+  --very-dark-gray2: #172337;
+  --very-dark-gray: #212121;
   --tooltip-bg-color: #2d2d2d;
-  --primary: #363738;
+
+  // Flipkart-like primary palette
+  --primary: #2874f0;
+  --primary-dark: #2455f4;
+  --primary-light: #e7f0ff;
+
+  // Neutrals
   --brown: #504242;
   --dark-gray: #4C5355;
-  --light-gray: #7D8184;
-  --regular-light-gray: #999999;
+  --light-gray: #878787;
+  --regular-light-gray: #b0b0b0;
   --gray-blue: #848d97;
-  --light-blue: #A0BCE0;
-  --medium-light-gray: #cbcbcb;
-  --very-light-gray: #EDEDED;
+  --light-blue: #a0bce0;
+  --medium-light-gray: #d3d3d3;
+  --very-light-gray: #e0e0e0;
   --very-light-gray2: #f5f5f5;
-  --secondary-white: #FAFAFA;
+  --secondary-white: #ffffff;
+  --website-bg: #f1f3f6;
+  --white: #ffffff;
+
+  // Accents
+  --dark-red: #a22f2f;
+  --dark-tomato: #b40404;
+  --tomato: #ff9f00; // Flipkart-style accent
+  --red: #ff0000;
+  --orange-degree2: #ff9f00;
+  --rose: #e07575;
+  --green: #078639;
+  --blue: #2874f0;
+  --turquoise: #4ac2e8;
+  --yellow: #ffe11b;
+
+  // Skeletons
   --skeleton-color1: #f6f7f8;
   --skeleton-color2: #edeef1;
-  --website-bg: #fdfdfd;
-  --white: #fff;
-  --dark-red: #A22F2F;
-  --dark-tomato: #B40404;
-  --tomato: #db4444;
-  --red: #ff0000;
-  --orange-degree2: #ff8d23;
-  --rose: #E07575;
-  --green: #078639;
-  --blue: #4493f8;
-  --turquoise: #4AC2E8;
-  --yellow: #fffb19;
 }

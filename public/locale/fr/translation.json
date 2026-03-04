@@ -210,7 +210,7 @@
     },
     "section5": {
       "downloadApp": "Télécharger l'application",
-      "saveThreeDollars": "Économisez 3 $ avec l'application, nouveau utilisateur uniquement"
+      "saveThreeDollars": "Économisez ₹250 avec l'application, nouveau utilisateur uniquement"
     },
     "copyRightsText": {
       "designedBy": "Site Web conçu par",
@@ -312,7 +312,7 @@
       "car": {
         "iconAlt": "Voiture",
         "title": "LIVRAISON GRATUITE ET RAPIDE",
-        "description": "Livraison gratuite pour toutes les commandes de plus de 140 $"
+        "description": "Livraison gratuite pour toutes les commandes de plus de ₹10 000"
       },
       "headphone": {
         "iconAlt": "Écouteurs",

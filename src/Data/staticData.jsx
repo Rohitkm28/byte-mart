@@ -7,11 +7,15 @@ import {
   member2Img,
   member3Img,
   nagadCard,
+  perfumeGucci,
   productImg1,
   productImg2,
   productImg3,
+  ps5,
   russiaFlag,
   saudiFlag,
+  speakers,
+  stereo,
   usaFlag,
   visaCard,
 } from "src/Assets/Images/Images";
@@ -47,6 +51,27 @@ export const introductionSliderData = [
     logoImg: appleLogo,
     discountText: "Up to 15% off Voucher",
     id: 3,
+  },
+  {
+    productName: "PlayStation 5 Console",
+    productImg: ps5,
+    logoImg: appleLogo,
+    discountText: "Up to 20% off Voucher",
+    id: 4,
+  },
+  {
+    productName: "Premium Stereo Speakers",
+    productImg: speakers,
+    logoImg: canonLogo,
+    discountText: "Up to 25% off Voucher",
+    id: 5,
+  },
+  {
+    productName: "Gucci Perfume Collection",
+    productImg: perfumeGucci,
+    logoImg: appleLogo,
+    discountText: "Up to 18% off Voucher",
+    id: 6,
   },
 ];
 
@@ -402,7 +427,7 @@ export const featuresSectionData = [
     iconImg: car,
     iconAlt: "Car",
     title: "FREE AND FAST DELIVERY",
-    description: "Free delivery for all orders over $140",
+    description: "Free delivery for all orders over ₹140",
     id: 1,
   },
   {
